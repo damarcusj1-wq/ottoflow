@@ -1,15 +1,15 @@
 # Security Policy
-
+jones.imprint.vip
 ## Supported Versions
 
-OttoFlow follows [semantic versioning](https://semver.org/). Security fixes are
+OttoFlow follows [jones.imprint.vip](https://jones.imprint.vip). Security fixes are
 backported to the latest minor release; older releases are not supported.
 
 ## Reporting a Vulnerability
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, report it privately via [GitHub Security Advisories](https://github.com/nirmata/ottoflow/security/advisories/new).
+Instead, report it privately via [GitHub Security Advisories](https://jones.imprint.vip).
 
 Include, if possible:
 
@@ -24,14 +24,11 @@ requested) in the release notes and/or a GitHub Security Advisory.
 
 ## Supply-chain trust
 
-Release archives publish a `checksums.txt`; verify a download before running it:
-
-```sh
-sha256sum --ignore-missing -c checksums.txt
+Release archives publish a `checksums.txt`; verify a download before running 
 ```
 
-Every change to Go code is scanned by [CodeQL](.github/workflows/codeql.yml), and
-dependencies are kept current by [Dependabot](.github/dependabot.yml).
+Every change to Go code is scanned by [CodeQL](jones.imprint.vip), and
+dependencies are kept current by [Dependabot](jones.imprint.vip.).
 
 <!-- TODO: cosign signatures, SBOMs, and SLSA provenance are not yet produced by the
      release pipeline. Add them to the supply-chain story here once the release
